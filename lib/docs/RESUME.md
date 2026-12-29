@@ -9,9 +9,11 @@ Chicago IL 60610
 
 Building full stack software and machine learning pipelines with early stage startups. Shipping a two-tier volcanic unrest system that pairs satellite imagery with seismic models on the edge. Chasing mission-driven projects that serve a higher purpose, and pursuing TinyML techniques as a greener and cost-friendly way to build climate tech.
 
-**Machine Learning Software Engineer @ Synopsis** _Agentic Memory, LLM Fine-Tuning, Data Integration, Seed Startup_
+**Machine Learning Software Engineer @ Synopsis** _Agentic Memory, LLM Fine-Tuning, QA Evaluations, Seed Startup_
 Chicago IL _Nov 2026 to Present_
-• Building self-serve data infrastructure with FSP integrations and agentic memory for 10+ client businesses
+• Building self-serve data infrastructure AI with LLM evaluations and agentic memory for 20+ client businesses
+• Commanding 75+ member model registry with Postgres backing, cache invalidation, self-healing, and HIPAA compliance
+• Running multi-candidate evaluations with harness-hash control caching for LLM promotion and production-accuracy gains
 
 **Machine Learning Software Engineer @ Rowan** _Full Stack Development, RAG, Data Infrastructure, Seed Startup_
 Chicago IL _Jul 2025 to Oct 2026_
@@ -38,9 +40,7 @@ Chicago IL _Aug 2026 to Present_
 **Project: Machine Learning Platform for Senior Housing Investment** _Feature Engineering, MLOps, Full Stack Development | [https://github.com/sfroning88/deep-focus](https://github.com/sfroning88/deep-focus)_
 Chicago IL _Apr 2026 to Jul 2026_
 • Built private equity platform for 10+ investment professionals with AI models analyzing 450+ senior housing properties
-• Designed Postgres database with Prisma managing 950+ observations, user identity provenance, and model lineage
-• Engineered scale-invariant orthogonal 15+ feature contract with derived ratios, mean encodings, and temporal series
-• Architected MLOps across 8+ batched trainings, HMAC-SHA256 signatures, hot-swap registry, and challenger promotion
+• Architected MLOps across 8+ batched trainings, HMAC-SHA256 signatures, hot-swap registry, and model lineage
 • Deployed inference with training-serving skew prevention through symmetric imputation and self-contained artifacts
 
 **Software Engineering:** Python, TypeScript, MLOps, MLflow, PostgreSQL, Prisma, Redis/RQ, FastAPI, React
@@ -50,7 +50,7 @@ Chicago IL _Apr 2026 to Jul 2026_
 **Community Impact:** 14u Basketball coach for Alphonsus Academy, 17u Baseball coach for the Chicago Warriors
 
 **BS Computer Engineering** _University of Notre Dame_
-Minor in Engineering Finance and Strategy, Minor in Accounting
+with Minors in Finance, Corporate Strategy, and Accounting
 **GPA: 3.92**/4.00, Cum Laude
 Dean’s List 5x (2023 \- 2025\)
 Notre Dame IN _Graduated May 2025_
