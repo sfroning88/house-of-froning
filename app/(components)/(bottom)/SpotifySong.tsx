@@ -70,7 +70,7 @@ export function SpotifySong({
           <h2
             className={`font-semibold truncate ${isMobile ? "text-base" : "text-xl"}`}
           >
-            Music To My Ears
+            MUSIC
           </h2>
           <button
             onClick={onClose}

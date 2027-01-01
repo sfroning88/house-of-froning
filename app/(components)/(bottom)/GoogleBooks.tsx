@@ -69,7 +69,7 @@ export function GoogleBooks({
           <h2
             className={`font-semibold truncate ${isMobile ? "text-base" : "text-xl"}`}
           >
-            Get Yo Knowledge Up
+            LIBRARY
           </h2>
           <button
             onClick={onClose}
@@ -137,7 +137,8 @@ export function GoogleBooks({
                   <p
                     className={`text-slate-500 ${isMobile ? "text-xs" : "text-sm"}`}
                   >
-                    I&apos;ve been reading this for {bookToShow.daysToRead} now!
+                    I&apos;ve been reading this for {bookToShow.daysToRead} days
+                    now!
                   </p>
                 </div>
               )}

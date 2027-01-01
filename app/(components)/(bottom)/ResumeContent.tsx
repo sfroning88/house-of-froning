@@ -66,7 +66,7 @@ export function ResumeContent({
           <h2
             className={`font-semibold truncate ${isMobile ? "text-base" : "text-xl"}`}
           >
-            The Boring Bits
+            RESUME
           </h2>
           <button
             onClick={onClose}

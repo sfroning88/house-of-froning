@@ -11,8 +11,8 @@ Building full stack software and machine learning pipelines with early stage sta
 
 **Machine Learning Software Engineer @ Synopsis** _Agentic Memory, LLM Fine-Tuning, QA Evaluations, Seed Startup_
 Chicago IL _Nov 2026 to Present_
-• Building self-serve data infrastructure AI with LLM evaluations and agentic memory for 20+ client businesses
-• Commanding 75+ member model registry with Postgres backing, cache invalidation, self-healing, and HIPAA compliance
+• Building self-serve data warehouse infrastructure AI with LLM evaluations and agentic memory for 20+ isolated tenants
+• Commanding 100+ member model registry with Postgres backing, cache invalidation, self-healing, and HIPAA compliance
 • Running multi-candidate evaluations with harness-hash control caching for LLM promotion and production-accuracy gains
 
 **Machine Learning Software Engineer @ Rowan** _Full Stack Development, RAG, Data Infrastructure, Seed Startup_

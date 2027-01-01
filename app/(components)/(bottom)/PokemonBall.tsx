@@ -81,7 +81,7 @@ export function PokemonBall({
           <h2
             className={`font-sans font-bold text-black tracking-wider uppercase ${isMobile ? "text-sm" : "text-base"}`}
           >
-            See You In Pokémon Champions
+            POKEMON CHAMPIONS
           </h2>
           <button
             onClick={onClose}
